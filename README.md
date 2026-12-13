@@ -387,3 +387,13 @@ Powered by DeepSeek AI Research Technology • Validated by ChatGPT
 https://api.star-history.com/svg?repos=nicolassantiago/q6g-vos&type=Date
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. ACADEMIC FRAMING`
+2. `2. COMPREHENSIVE DEEP DIVE`
+3. `3. TECHNICAL SPECIFICATIONS`
+4. `4. TECHNICAL IMPLEMENTATION`
+5. `5. WHITEPAPER`
